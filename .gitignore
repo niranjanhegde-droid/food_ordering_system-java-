@@ -1,0 +1,29 @@
+# ---- Compiled output ----
+build/
+*.class
+*.jar
+!lib/*.jar
+
+# ---- Build script temp files ----
+sources.txt
+manifest.txt
+
+# ---- Secrets / local config ----
+# db.properties holds your local MySQL username & password - don't commit real credentials.
+db.properties
+
+# ---- IDE files ----
+.vscode/
+.idea/
+*.iml
+.settings/
+.classpath
+.project
+bin/
+
+# ---- OS junk ----
+.DS_Store
+Thumbs.db
+
+# ---- Logs ----
+*.log
